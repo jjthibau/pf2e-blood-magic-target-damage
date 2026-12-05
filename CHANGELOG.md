@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- Update GitHub Actions setup-python to v7.1.0 for CI and release builds. Foundry gameplay is unchanged.
+
 ## 0.3.1
 
 - Omit Psychopomp damage for constructs and let the damage applier verify a spell attack hit before adding Blood Magic. Include the mobile benefit-choice API.
